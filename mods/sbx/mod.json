@@ -1,0 +1,11 @@
+{
+  "place": "none",
+  "title": "Sandboxes",
+  "version": "0.1.0",
+  "overlay": { "kind": "dialog", "width": 560 },
+  "palette": [
+    { "title": "Docker Sandboxes", "command": "mod.open", "args": { "name": "sbx" }, "words": "sbx docker sandbox egress policy blocked" },
+    { "title": "Toggle the Sandboxes panel", "command": "sbx.toggle", "words": "sbx docker sandbox" },
+    { "title": "Refresh sandboxes", "command": "sbx.refresh", "words": "sbx docker sandbox" }
+  ]
+}
